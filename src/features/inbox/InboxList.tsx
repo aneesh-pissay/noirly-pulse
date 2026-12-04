@@ -110,7 +110,7 @@ export function InboxList({ currentUserId, workspaceId }: Props) {
   return (
     <div className="mx-auto w-full max-w-2xl space-y-8 p-6">
       <div>
-        <h1 className="text-lg font-semibold">Inbox</h1>
+        <h1 className="text-lg font-medium">Inbox</h1>
         <p className="mt-1 text-sm text-muted-foreground">
           {workspaceId
             ? "Unread channels and mentions in this workspace."
@@ -121,7 +121,7 @@ export function InboxList({ currentUserId, workspaceId }: Props) {
       <section aria-labelledby="inbox-unread" className="space-y-2">
         <h2
           id="inbox-unread"
-          className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground"
+          className="font-mono text-[0.75rem] text-muted-foreground"
         >
           Unread conversations
         </h2>
@@ -149,7 +149,7 @@ export function InboxList({ currentUserId, workspaceId }: Props) {
                   </span>
                 </span>
                 <span
-                  className="font-mono text-[11px] text-[var(--accent)]"
+                  className="font-mono text-[0.75rem] text-[var(--accent)]"
                   aria-label={`${row.unread} unread`}
                 >
                   {row.unread > 99 ? "99+" : row.unread}
@@ -164,7 +164,7 @@ export function InboxList({ currentUserId, workspaceId }: Props) {
         <div className="flex items-center justify-between">
           <h2
             id="inbox-pings"
-            className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground"
+            className="font-mono text-[0.75rem] text-muted-foreground"
           >
             Mentions and replies
           </h2>
@@ -211,7 +211,7 @@ export function InboxList({ currentUserId, workspaceId }: Props) {
                   </span>
                   <time
                     dateTime={item.createdAt}
-                    className="font-mono text-[11px] text-muted-foreground"
+                    className="font-mono text-[0.75rem] text-muted-foreground"
                   >
                     {new Date(item.createdAt).toLocaleString([], {
                       month: "short",

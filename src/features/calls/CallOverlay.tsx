@@ -172,10 +172,10 @@ export function CallOverlay() {
       {reconnecting ? <CallReconnectBanner /> : null}
       <header className="flex items-center justify-between px-5 py-4">
         <div>
-          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-call-accent">
+          <p className="font-mono text-[0.75rem] text-call-accent">
             {type === "video" ? "Video" : "Voice"}
           </p>
-          <h1 className="font-display text-xl font-bold uppercase tracking-[-0.04em]">{peerName || "Call"}</h1>
+          <h1 className="font-display text-xl font-medium tracking-[-0.04em]">{peerName || "Call"}</h1>
         </div>
         <div className="flex items-center gap-4">
           {startedAt && (status === "active" || status === "reconnecting") ? (
@@ -186,7 +186,7 @@ export function CallOverlay() {
           <ConnectionQualityChip quality={quality} />
           <button
             type="button"
-            className="font-mono text-[11px] uppercase tracking-[0.12em] text-white/55 hover:text-white"
+            className="font-mono text-[0.75rem] text-white/55 hover:text-white"
             onClick={() => setLayout("pip")}
           >
             Minimize

@@ -84,7 +84,7 @@ export function ParticipantTile({
           <Avatar name={name} src={avatarUrl} size="lg" className="size-16 text-lg" />
         </div>
       ) : null}
-      <div className="absolute bottom-2 left-2 flex items-center gap-2 bg-black/50 px-2 py-1 font-mono text-[11px] uppercase tracking-[0.12em]">
+      <div className="absolute bottom-2 left-2 flex items-center gap-2 bg-black/50 px-2 py-1 font-mono text-[0.75rem]">
         <span>{local ? "You" : name}</span>
         {muted ? <span className="text-call-warning">Muted</span> : null}
         {handRaised ? <span className="text-call-accent">Hand</span> : null}

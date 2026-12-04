@@ -23,7 +23,7 @@ export default async function WorkspaceHomePage({ params }: Params) {
   return (
     <div className="flex h-full min-h-0 flex-col overflow-y-auto">
       <div className="border-b border-[var(--hairline)] px-4 py-4 sm:px-6">
-        <h1 className="font-display text-2xl font-semibold tracking-tight md:text-3xl">
+        <h1 className="font-display text-2xl font-medium tracking-tight md:text-3xl">
           {workspace.name}
         </h1>
         <p className="mt-2 max-w-xl text-sm text-muted-foreground">

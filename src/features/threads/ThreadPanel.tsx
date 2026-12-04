@@ -77,7 +77,7 @@ export function ThreadPanel({
     >
       <div className="flex items-center justify-between border-b border-[var(--hairline)] px-4 py-3">
         <div>
-          <p className="text-sm font-semibold">Thread</p>
+          <p className="text-sm font-medium">Thread</p>
           <p className="text-xs text-muted-foreground">{label}</p>
         </div>
         <IconButton label="Close thread" onClick={onClose}>

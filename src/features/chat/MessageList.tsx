@@ -297,7 +297,7 @@ export function MessageList({
                   <div
                     role="separator"
                     aria-label="New messages"
-                    className="my-2 flex items-center gap-3 px-4 font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--accent)]"
+                    className="my-2 flex items-center gap-3 px-4 font-mono text-[0.75rem] text-[var(--accent)]"
                   >
                     <span className="h-px flex-1 bg-[var(--accent)]/40" />
                     New

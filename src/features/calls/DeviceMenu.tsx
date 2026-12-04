@@ -33,7 +33,7 @@ export function DeviceMenu() {
       </button>
       {open ? (
         <div className="absolute bottom-12 right-0 z-10 w-64 border border-dashed border-white/20 bg-call-elevated p-3 text-left text-sm text-call-ink">
-          <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">Microphone</p>
+          <p className="font-mono text-[0.75rem] text-white/45">Microphone</p>
           {mics.map((device) => (
             <DeviceOption
               key={device.deviceId}
@@ -47,7 +47,7 @@ export function DeviceMenu() {
           ))}
           {type === "video" ? (
             <>
-              <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">Camera</p>
+              <p className="mt-3 font-mono text-[0.75rem] text-white/45">Camera</p>
               {cams.map((device) => (
                 <DeviceOption
                   key={device.deviceId}
@@ -63,7 +63,7 @@ export function DeviceMenu() {
           ) : null}
           {outs.length > 0 ? (
             <>
-              <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">Speaker</p>
+              <p className="mt-3 font-mono text-[0.75rem] text-white/45">Speaker</p>
               {outs.map((device) => (
                 <DeviceOption
                   key={device.deviceId}

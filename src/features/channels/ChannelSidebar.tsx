@@ -42,7 +42,7 @@ export function ChannelSidebar({ workspaceId, onNavigate }: Props) {
   return (
     <aside className="flex w-[260px] shrink-0 flex-col bg-background">
       <div className="border-b border border-[var(--hairline)] px-4 py-4">
-        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
+        <p className="font-mono text-[0.75rem] text-muted-foreground">
           Channels
         </p>
         {canCreate ? (
@@ -83,12 +83,12 @@ export function ChannelSidebar({ workspaceId, onNavigate }: Props) {
                 onClick={onNavigate}
                 className={itemClass(active)}
               >
-                <span className="font-mono text-[10px] uppercase tracking-wide opacity-60">
+                <span className="font-mono text-[0.75rem] opacity-60">
                   #
                 </span>
                 <span className="min-w-0 flex-1 truncate">{label}</span>
                 {channel.visibility === "private" ? (
-                  <span className="font-mono text-[10px] uppercase tracking-wide opacity-60">
+                  <span className="font-mono text-[0.75rem] opacity-60">
                     Private
                   </span>
                 ) : null}

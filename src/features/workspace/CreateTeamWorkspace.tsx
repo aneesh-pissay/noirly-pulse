@@ -53,7 +53,7 @@ export function CreateTeamWorkspace() {
       onSubmit={onSubmit}
       className="absolute left-16 top-20 z-50 w-64 border border border-[var(--hairline)] bg-[var(--surface)] p-3"
     >
-      <label className="block font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground" htmlFor="team-name">
+      <label className="block font-mono text-[0.75rem] text-muted-foreground" htmlFor="team-name">
         Team name
       </label>
       <input
@@ -70,7 +70,7 @@ export function CreateTeamWorkspace() {
         <button
           type="submit"
           disabled={pending}
-          className="h-8 flex-1 bg-ink text-xs font-semibold text-canvas disabled:opacity-50"
+          className="h-8 flex-1 bg-ink text-xs font-medium text-canvas disabled:opacity-50"
         >
           {pending ? "Saving…" : "Create"}
         </button>

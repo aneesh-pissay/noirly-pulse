@@ -101,7 +101,7 @@ export function NotificationSettings() {
   return (
     <div className="space-y-6">
       <section className="space-y-3 border border border-[var(--hairline)] bg-[var(--surface)] p-5">
-        <h2 className="text-sm font-semibold text-foreground">Default notifications</h2>
+        <h2 className="text-sm font-medium text-foreground">Default notifications</h2>
         <p className="text-sm text-muted-foreground">
           Applies to new conversations. Override any channel from its Settings.
         </p>
@@ -128,7 +128,7 @@ export function NotificationSettings() {
       </section>
 
       <section className="space-y-3 border border border-[var(--hairline)] bg-[var(--surface)] p-5">
-        <h2 className="text-sm font-semibold text-foreground">Browser push</h2>
+        <h2 className="text-sm font-medium text-foreground">Browser push</h2>
         {pushState === "unsupported" ? (
           <p className="text-sm text-muted-foreground">Push is not supported in this browser.</p>
         ) : pushState === "denied" ? (

@@ -32,8 +32,8 @@ export function PermissionDeniedCard({
   const text = copy[kind];
   return (
     <div className="max-w-md border border-dashed border-call-warning/50 bg-call-elevated p-5 text-call-ink">
-      <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-call-warning">Permission</p>
-      <h2 className="mt-2 font-display text-xl font-bold uppercase tracking-[-0.04em]">{text.title}</h2>
+      <p className="font-mono text-[0.75rem] text-call-warning">Permission</p>
+      <h2 className="mt-2 font-display text-xl font-medium tracking-[-0.04em]">{text.title}</h2>
       <p className="mt-2 text-sm text-white/65">{message && message !== "Permission denied" ? message : text.body}</p>
       <div className="mt-4 flex gap-2">
         {onRetry ? (

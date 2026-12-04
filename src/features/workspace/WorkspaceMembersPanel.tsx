@@ -55,7 +55,7 @@ export function WorkspaceMembersPanel({ workspaceId, currentUserId }: Props) {
   return (
     <div className="mx-auto flex w-full max-w-2xl flex-col gap-6 p-6">
       <div>
-        <h1 className="text-lg font-semibold">Members</h1>
+        <h1 className="text-lg font-medium">Members</h1>
         <p className="mt-1 text-sm text-muted-foreground">
           Invite teammates by email. If they already use Pulse, they join immediately.
         </p>
@@ -93,7 +93,7 @@ export function WorkspaceMembersPanel({ workspaceId, currentUserId }: Props) {
               <p className="truncate text-sm font-medium">{user.displayName}</p>
               <p className="truncate text-xs text-muted-foreground">{user.email}</p>
             </div>
-            <span className="rounded bg-background px-2 py-0.5 font-mono text-[10px] uppercase text-muted-foreground">
+            <span className="rounded bg-background px-2 py-0.5 font-mono text-[0.75rem] text-muted-foreground">
               {memberRole}
             </span>
             {canManage && user.id !== currentUserId && memberRole !== "owner" ? (

@@ -80,7 +80,7 @@ export function CallPiP() {
       {href ? (
         <Link
           href={href}
-          className="absolute bottom-1 left-1 bg-black/55 px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.12em] text-white"
+          className="absolute bottom-1 left-1 bg-black/55 px-2 py-0.5 font-mono text-[0.75rem] text-white"
         >
           Go to conversation
         </Link>

@@ -43,10 +43,10 @@ export function IncomingCallModal({ userId }: { userId: string }) {
         className="relative z-10 w-full max-w-md border border-dashed border-white/20 bg-call-elevated p-6 text-call-ink"
       >
         <LiveRegion message={`${label} from ${incoming.initiatedByName}`} />
-        <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-call-accent">
+        <p className="font-mono text-[0.75rem] text-call-accent">
           Incoming
         </p>
-        <h2 id="incoming-call-title" className="mt-2 font-display text-2xl font-bold uppercase tracking-[-0.04em]">
+        <h2 id="incoming-call-title" className="mt-2 font-display text-2xl font-medium tracking-[-0.04em]">
           {incoming.initiatedByName}
         </h2>
         <p className="mt-1 text-sm text-white/60">{label}</p>

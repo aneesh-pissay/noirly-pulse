@@ -150,7 +150,7 @@ export function ChatView({
           />
         ) : null}
         <div className="min-w-0 flex-1">
-          <h1 className="truncate text-sm font-semibold">{channelLabel}</h1>
+          <h1 className="truncate text-sm font-medium">{channelLabel}</h1>
           {conversation.topic ? (
             <p className="truncate text-xs text-muted-foreground">{conversation.topic}</p>
           ) : realtimeEnabled ? (
@@ -245,9 +245,9 @@ export function ChatView({
             {names.slice(0, 3).join(", ")}
             {names.length > 3 ? ` and ${names.length - 3} more` : ""} typing
             <span className="ml-1 inline-flex gap-0.5" aria-hidden>
-              <span className="animate-pulse">.</span>
-              <span className="animate-pulse [animation-delay:150ms]">.</span>
-              <span className="animate-pulse [animation-delay:300ms]">.</span>
+              <span className="">.</span>
+              <span className="[animation-delay:150ms]">.</span>
+              <span className="[animation-delay:300ms]">.</span>
             </span>
           </p>
         ) : null}
@@ -361,7 +361,7 @@ function ThreadParent({
           dangerouslySetInnerHTML={{ __html: renderMarkdownToSafeHtml(parent.content) }}
         />
       )}
-      <p className="mt-1 font-mono text-[11px] text-muted-foreground">
+      <p className="mt-1 font-mono text-[0.75rem] text-muted-foreground">
         {parent.replyCount} {parent.replyCount === 1 ? "reply" : "replies"}
       </p>
     </div>

@@ -20,7 +20,7 @@ export function NotificationsPanel() {
 
   return (
     <div className="mx-auto w-full max-w-2xl space-y-4 p-6">
-      <h1 className="text-lg font-semibold">Notifications</h1>
+      <h1 className="text-lg font-medium">Notifications</h1>
       {items.length === 0 ? (
         <p className="text-sm text-muted-foreground">No notifications yet.</p>
       ) : (

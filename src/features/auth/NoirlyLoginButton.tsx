@@ -184,14 +184,15 @@ export function NoirlyLoginButton({ redirectTo = "/inbox" }: { redirectTo?: stri
       ) : null}
       <Button
         type="button"
-        className="h-12 w-full font-mono text-[11px] uppercase tracking-[0.16em]"
+        size="lg"
+        className="w-full"
         onClick={openIdentityPopup}
         disabled={waiting}
       >
         {signedIn ? "Signing in…" : waiting ? "Waiting for Identity…" : "Noirly Login"}
       </Button>
       {error ? (
-        <p className="font-mono text-[11px] tracking-[0.08em] text-[var(--muted-foreground)]">{error}</p>
+        <p className="field-error text-center" role="alert">{error}</p>
       ) : null}
     </div>
   );

@@ -260,7 +260,7 @@ export function MessageComposer({
           Send
         </Button>
       </div>
-      <p className="mt-1 px-1 font-mono text-[10px] text-muted-foreground">
+      <p className="mt-1 px-1 font-mono text-[0.75rem] text-muted-foreground">
         {enterSends ? "Enter" : "Ctrl/⌘+Enter"} to send · Shift+Enter for a new line · @ to mention
       </p>
     </div>

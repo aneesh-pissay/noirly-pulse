@@ -8,7 +8,7 @@ export function PreferencesForm() {
   const enterSends = useSyncExternalStore(subscribePreferences, readEnterToSend, () => true);
   return (
     <section className="space-y-3 border border-[var(--hairline)] bg-[var(--surface)] p-5">
-      <h2 className="text-sm font-semibold">Sending messages</h2>
+      <h2 className="text-sm font-medium">Sending messages</h2>
       <fieldset className="space-y-2 text-sm">
         <legend className="sr-only">Send key</legend>
         <label className="flex cursor-pointer gap-3 border border-[var(--hairline)] px-3 py-3">

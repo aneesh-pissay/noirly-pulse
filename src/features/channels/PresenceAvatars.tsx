@@ -22,7 +22,7 @@ export function PresenceAvatars({ conversationId }: { conversationId: string }) 
         />
       ))}
       {members.length > 5 ? (
-        <span className="flex size-8 items-center justify-center bg-[var(--surface)] text-[10px] text-muted-foreground ring-2 ring-canvas">
+        <span className="flex size-8 items-center justify-center bg-[var(--surface)] text-[0.75rem] text-muted-foreground ring-2 ring-canvas">
           +{members.length - 5}
         </span>
       ) : null}

@@ -41,7 +41,7 @@ export function DmSidebar({ currentUserId, onNavigate }: Props) {
   return (
     <aside className="flex w-[260px] shrink-0 flex-col bg-background">
       <div className="border-b border border-[var(--hairline)] px-4 py-4">
-        <p className="px-0 pb-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
+        <p className="px-0 pb-2 font-mono text-[0.75rem] text-muted-foreground">
           Direct messages
         </p>
         <div className="flex gap-px">

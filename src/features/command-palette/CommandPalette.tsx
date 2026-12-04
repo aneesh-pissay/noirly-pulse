@@ -166,7 +166,7 @@ export function CommandPalette({ workspaces, currentUserId }: Props) {
                   >
                     <span>#{channel.name ?? channel.slug}</span>
                     {channel.unreadCount > 0 ? (
-                      <span className="font-mono text-[10px]">{channel.unreadCount} unread</span>
+                      <span className="font-mono text-[0.75rem]">{channel.unreadCount} unread</span>
                     ) : null}
                   </Command.Item>
                 ))}
@@ -182,7 +182,7 @@ export function CommandPalette({ workspaces, currentUserId }: Props) {
                   >
                     <span>{conversationTitle(conversation, currentUserId)}</span>
                     {conversation.unreadCount > 0 ? (
-                      <span className="font-mono text-[10px]">{conversation.unreadCount} unread</span>
+                      <span className="font-mono text-[0.75rem]">{conversation.unreadCount} unread</span>
                     ) : null}
                   </Command.Item>
                 ))}

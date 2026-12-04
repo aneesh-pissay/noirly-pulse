@@ -55,7 +55,7 @@ export function SearchPanel({ workspaceId, currentUserId }: Props) {
   return (
     <div className="mx-auto w-full max-w-2xl space-y-4 p-6">
       <div>
-        <h1 className="text-lg font-semibold">Search</h1>
+        <h1 className="text-lg font-medium">Search</h1>
         <p className="mt-1 text-sm text-muted-foreground">
           {workspaceId
             ? "Search messages across channels you can access in this workspace."
@@ -92,7 +92,7 @@ export function SearchPanel({ workspaceId, currentUserId }: Props) {
                 href={href}
                 className="block rounded-lg border border-[var(--hairline)] bg-[var(--surface)] px-4 py-3 text-sm transition hover:bg-[var(--surface-2)] hover:text-[var(--foreground)]"
               >
-                <p className="flex justify-between gap-3 font-mono text-[10px] text-muted-foreground">
+                <p className="flex justify-between gap-3 font-mono text-[0.75rem] text-muted-foreground">
                   <span className="truncate">
                     {where}
                     {sender ? ` · ${sender.displayName}` : ""}

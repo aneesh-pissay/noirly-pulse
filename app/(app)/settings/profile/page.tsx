@@ -12,11 +12,11 @@ export default async function ProfileSettingsPage() {
     <div className="space-y-4">
       <dl className="space-y-3 border border-[var(--hairline)] bg-[var(--surface)] p-5 text-sm">
         <div>
-          <dt className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">Name</dt>
+          <dt className="font-mono text-[0.75rem] text-muted-foreground">Name</dt>
           <dd className="mt-1 text-foreground">{ctx.displayName}</dd>
         </div>
         <div>
-          <dt className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">Email</dt>
+          <dt className="font-mono text-[0.75rem] text-muted-foreground">Email</dt>
           <dd className="mt-1 text-foreground">{ctx.email}</dd>
         </div>
       </dl>

@@ -39,7 +39,7 @@ export function ChannelDirectory({ workspaceId }: Props) {
     <section className="mx-auto w-full max-w-2xl space-y-4 p-6" aria-labelledby="channel-directory">
       <div className="flex items-end justify-between gap-3">
         <div>
-          <h2 id="channel-directory" className="text-lg font-semibold">
+          <h2 id="channel-directory" className="text-lg font-medium">
             Channels
           </h2>
           <p className="mt-1 text-sm text-muted-foreground">
@@ -83,13 +83,13 @@ export function ChannelDirectory({ workspaceId }: Props) {
                 ) : null}
               </span>
               {channel.visibility === "private" ? (
-                <span className="font-mono text-[10px] uppercase tracking-wide text-muted-foreground">
+                <span className="font-mono text-[0.75rem] text-muted-foreground">
                   Private
                 </span>
               ) : null}
               {channel.unreadCount > 0 ? (
                 <span
-                  className="font-mono text-[11px] text-[var(--accent)]"
+                  className="font-mono text-[0.75rem] text-[var(--accent)]"
                   aria-label={`${channel.unreadCount} unread`}
                 >
                   {channel.unreadCount > 99 ? "99+" : channel.unreadCount}
